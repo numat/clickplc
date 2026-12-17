@@ -32,7 +32,7 @@ setup(
             'pytest-cov',
             'pytest-xdist',
             'mypy==2.5.0',
-            'ruff==0.5.0',
+            'ruff==0.17.8',
         ],
     },
     license='GPLv2',
