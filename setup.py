@@ -31,7 +31,7 @@ setup(
             'pytest-asyncio>=0.23.7,<=0.23.9',
             'pytest-cov',
             'pytest-xdist',
-            'mypy==2.4.1',
+            'mypy==2.5.0',
             'ruff==0.5.0',
         ],
     },
